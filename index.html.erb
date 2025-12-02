@@ -1,0 +1,45 @@
+
+
+
+for i in 0..100 
+    
+    isPrime = true
+    for j in 2..Math.sqrt(i)
+        if i % j == 0
+           isPrime = false
+           break
+        end
+    end
+    
+    
+    
+    if i <= 0 
+          puts "#{i} is an invalid number"
+            puts "-----"
+            puts "-----"
+            puts "-----"
+            puts "-----"
+            puts ""
+    elsif isPrime && i % 2 == 0
+            puts "#{i} is even prime number"
+            puts "---"
+    elsif isPrime && i % 2 != 0
+            puts "#{i} is odd prime number"
+            puts "---"
+    elsif i % 2 == 0
+    puts "#{i} is even"
+            puts "---"
+    elsif i % 2 != 0
+
+    puts "#{i} is Odd number "
+            puts "---"
+    else
+    puts "invalid number"
+    
+end
+end
+
+
+
+
+
